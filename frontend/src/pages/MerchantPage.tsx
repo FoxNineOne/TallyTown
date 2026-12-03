@@ -65,7 +65,7 @@ function Merchant() {
     }
 
     fetchMerchantCampaigns();
-  }, [merchantCampaigns]);
+  }, []);
 
   // End
   if (merchant) {

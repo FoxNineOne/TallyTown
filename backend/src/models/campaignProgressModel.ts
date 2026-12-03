@@ -59,4 +59,6 @@ const campaignProgress = mongoose.model(
   "campaign_progress", // this stops mongo pluralising!
 );
 
+//TODO Add post middleware to ensure completedStamps reflects curent stamp array length;
+
 export default campaignProgress;
